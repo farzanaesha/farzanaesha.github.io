@@ -58,7 +58,7 @@ title: Home
   <div class="about-grid">
     <div>
       <h4>Education</h4>
-      <p>B.Sc. in Mathematics, University of Dhaka</p>
+      <p>M.Sc. in Mathematics, University of Dhaka<br>B.Sc. in Mathematics, University of Dhaka</p>
       <h4>Experience</h4>
       <p>Assistant Teacher (2024 to present)<br>Freelance data analyst on Freelancer and PeoplePerHour</p>
     </div>

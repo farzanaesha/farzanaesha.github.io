@@ -9,19 +9,19 @@ title: Home
     <h1 class="hero-title">
       Hi, I'm <span class="name-highlight">Farzana</span>
     </h1>
-    <p class="hero-subtitle">Researcher · Developer · Creator</p>
+    <p class="hero-subtitle">Data Analyst · Applied Mathematics · Quantitative Research</p>
     <p class="hero-bio">
-      I build thoughtful digital experiences, explore ideas through research,
-      and write about the things I learn along the way.
+      Mathematics graduate from the University of Dhaka. I turn messy data into clear
+      dashboards, and I build mathematical models of digital finance in Bangladesh.
     </p>
     <div class="hero-cta">
      <a href="{{ '/projects/' | relative_url }}" class="btn btn-primary">View Projects</a>
-     <a href="{{ '/blog/' | relative_url }}" class="btn btn-secondary">Read Blog</a>
+     <a href="{{ '/research/' | relative_url }}" class="btn btn-secondary">Research</a>
     </div>
   </div>
   <div class="hero-visual">
     <div class="avatar-ring">
-      <div class="avatar-inner">FA</div>
+      <div class="avatar-inner">FAE</div>
     </div>
     <div class="orbit orbit-1"><span class="orbit-dot"></span></div>
     <div class="orbit orbit-2"><span class="orbit-dot"></span></div>
@@ -34,19 +34,46 @@ title: Home
 
 <section class="cards-section">
   <div class="card">
-    <div class="card-icon">⚡</div>
-    <h3>Development</h3>
-    <p>Building clean, functional web experiences with modern tools and thoughtful architecture.</p>
+    <div class="card-icon">📊</div>
+    <h3>Data Analysis</h3>
+    <p>Web scraping, cleaning and merging messy sources (PDFs, Excel, Bangla text) into analysis-ready data with Python and pandas.</p>
   </div>
   <div class="card">
-    <div class="card-icon">🔬</div>
-    <h3>Research</h3>
-    <p>Diving deep into topics that matter — synthesizing complex ideas into clear insights.</p>
+    <div class="card-icon">🗺️</div>
+    <h3>Dashboards</h3>
+    <p>Interactive dashboards and choropleth maps with Plotly and Dash, plus Excel reports with pivots and charts.</p>
   </div>
   <div class="card">
-    <div class="card-icon">✍️</div>
-    <h3>Writing</h3>
-    <p>Sharing knowledge through articles, tutorials, and reflections on what I've learned.</p>
+    <div class="card-icon">∑</div>
+    <h3>Mathematical Modelling</h3>
+    <p>Dynamical systems, evolutionary game theory and Bayesian time-series models of mobile financial services and agent banking.</p>
+  </div>
+</section>
+
+<section class="section-divider">
+  <span class="divider-text">about</span>
+</section>
+
+<section class="about-section">
+  <div class="about-grid">
+    <div>
+      <h4>Education</h4>
+      <p>B.Sc. in Mathematics, University of Dhaka</p>
+      <h4>Experience</h4>
+      <p>Assistant Teacher (2024 to present)<br>Freelance data analyst on Freelancer and PeoplePerHour</p>
+    </div>
+    <div>
+      <h4>Tools</h4>
+      <p class="skill-tags">
+        <span>Python</span><span>pandas</span><span>SQL</span><span>Excel</span><span>Plotly</span><span>Dash</span>
+        <span>Jupyter</span><span>Web scraping</span><span>Machine learning</span><span>LaTeX</span>
+      </p>
+      <h4>Methods</h4>
+      <p class="skill-tags">
+        <span>ODE models</span><span>Bifurcation analysis</span><span>Maximum likelihood</span>
+        <span>Bootstrap</span><span>Bayesian / PMMH</span><span>Time series</span>
+      </p>
+    </div>
   </div>
 </section>
 
@@ -75,7 +102,7 @@ title: Home
 
 <section class="connect-section">
   <h2>Let's Connect</h2>
-  <p>I'm always open to interesting conversations, collaborations, and new ideas.</p>
+  <p>Open to data analysis projects, research collaborations and graduate study opportunities.</p>
   <div class="social-links">
     <a href="https://github.com/farzanaesha" target="_blank" class="social-link">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
@@ -83,13 +110,8 @@ title: Home
       </svg>
       GitHub
     </a>
-    <a href="mailto:hello@farzana.dev" class="social-link">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-        <polyline points="22,6 12,13 2,6"/>
-      </svg>
-      Email
-    </a>
+    <a href="https://orcid.org/0009-0006-4316-3960" target="_blank" class="social-link">ORCID</a>
+    <a href="https://www.freelancer.com/u/farzanaesha09" target="_blank" class="social-link">Freelancer</a>
   </div>
 </section>
 
@@ -345,6 +367,20 @@ title: Home
     transition: all 0.2s;
   }
   .social-link:hover { border-color: #c9a96e; color: #c9a96e; }
+
+  /* ─── About ─── */
+  .about-section { max-width: 900px; margin: 0 auto; padding: 0 2rem 2rem; }
+  .about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+  .about-section h4 {
+    font-family: 'Courier New', monospace; font-size: 0.75rem; letter-spacing: 0.2em;
+    text-transform: uppercase; color: #c9a96e; margin: 1.25rem 0 0.5rem; font-weight: normal;
+  }
+  .about-section p { color: #b0a898; font-size: 0.95rem; }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .skill-tags span {
+    border: 1px solid #333; border-radius: 2px; padding: 0.2rem 0.6rem;
+    font-family: 'Courier New', monospace; font-size: 0.75rem; color: #e8e4d9;
+  }
 
   /* ─── Responsive ─── */
   @media (max-width: 640px) {
